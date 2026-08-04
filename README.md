@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Selash%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=Angular+%7C+React+%7C+Node.js;RAG+%26+MCP+Agentic+AI+Systems;WebSockets+%7C+BullMQ+%7C+Azure;2.5+Years+%7C+Fusion+SaaS+%7C+1000%2B+Users)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F97316&center=true&vCenter=true&width=750&lines=Angular+%7C+React+%7C+Node.js;RAG+%26+MCP+Agentic+AI+Systems;WebSockets+%7C+BullMQ+%7C+Azure;2.5+Years+%7C+Fusion+SaaS+%7C+1000%2B+Users)](https://git.io/typing-svg)
 
 <p>
   <a href="https://linkedin.com/in/selash-kumar-1008a32b7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
@@ -57,7 +57,7 @@ const selash = {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Selashkumar&layout=compact&theme=dark&hide_border=true&title_color=F97316" width="50%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Selashkumar&layout=compact&theme=dark&hide_border=true&title_color=F97316&langs_count=8&card_width=400" width="50%" />
 </p>
 
 ---
