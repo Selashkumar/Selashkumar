@@ -52,13 +52,7 @@ const selash = {
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Selashkumar&theme=dark&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=F97316" width="60%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Selashkumar&theme=github_dark&exclude=HTML,CSS" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Selashkumar&theme=github_dark" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Selashkumar&theme=github_dark" width="32%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Selashkumar&theme=dark&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=F97316" width="65%" />
 </p>
 
 <p align="center">
